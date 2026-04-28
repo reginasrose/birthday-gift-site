@@ -1,0 +1,59 @@
+#body {
+    text-align: center;
+    font-family: 'Happy Monkey', cursive;
+    background: #DF932Fff;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#birthday-image {
+    width: 150px;
+    border-radius: 50%;
+    border: 6px solid #C82924ff;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0px 0px 1px black;
+}
+
+#bday-age {
+    background: #C82924ff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    margin-top: 40px;
+}
+
+#bday-date {
+    margin: 0;
+    background: #C82924ff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-bottom: 100px;
+}
+ 
+.git-section {
+    margin-top: 50px;
+}
+
+
+.gift-hint {
+    margin-top: 0px;
+}
+
+.git-title {
+    margin-bottom: 20px;
+}
+
+.gift-img {
+    width: 300px;
+    height: 300px;
+    background-image: url(images/gift-cover.jpg);
+    background-size: cover;
+    margin: 0 auto;
+    border: 6px solid white;
+    border-radius: 10px;
+    
+}
